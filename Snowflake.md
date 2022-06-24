@@ -77,13 +77,13 @@ warehouse = warehouse_name (ex: COMPUTE_WH)
 Example package usage:
 
 ```sh
-from transcribe import transcribe_snowflake_account
 
+from snowmad import snowflake
 
 # initialize connections
-sf_transcribe = transcribe_snowflake_account('snowflake.config',
-                                       source_config_name='hakkoda_snowflake', 
-                                       target_config_name='snowflake_target_account_rsa', 
+sf_transcribe = snowflake.transcribe('snowflake.config',
+                                       source_config_name='snowflake_source_account', 
+                                       target_config_name='snowflake_target_account', 
                                        conn_type_source = 'private_key', 
                                        conn_type_target = 'private_key',
                                        db_ignore_list = [""],
@@ -111,9 +111,6 @@ sf_transcribe.database_objects()
 #sf_transcribe.drop_objects(objects = 'databases')
 
 ```
-
-
-
 
 
 
