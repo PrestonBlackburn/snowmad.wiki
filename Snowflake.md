@@ -80,6 +80,25 @@ Example package usage:
 
 from snowmad import snowflake
 
+"""
+    Attributes:
+        config_file : str
+            the path of the config file that contains snowflake credentials for two accounts
+            currently only password authentication is supported
+        source_config_name : str
+            the name of the header in the config file for the snowflake source account credentials
+        target_config_name : str
+            the name of the header in the config file for the snowflake source account credentials
+        conn_type_source: str
+            source account authentication type. can be 'password' or 'private_key'
+        conn_type_target: str
+            source account authentication type. can be 'password' or 'private_key
+        db_ingore_list: list
+            list of database names that should not be replicated
+        return_sql: bool
+            if true all of the sql statements that are executed will be printed
+"""
+
 # initialize connections
 sf_transcribe = snowflake.transcribe('snowflake.config',
                                        source_config_name='snowflake_source_account', 
