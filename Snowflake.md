@@ -83,7 +83,7 @@ from snowmad import snowflake
 
 
 # initialize connections
-sf_transcribe = snowflake.transcribe('snowflake.config',
+sf_transcribe = snowflake.transcribe_account('snowflake.config',
                                        source_config_name='snowflake_source_account', 
                                        target_config_name='snowflake_target_account', 
                                        conn_type_source = 'private_key', 
